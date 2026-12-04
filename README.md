@@ -1,6 +1,6 @@
 # Clothing Trade Visual Novel
 
-A 2D Unity visual novel and wardrobe-trading game where players meet eccentric characters, negotiate trades, and collect modular outfits to customize their appearance. Built around a layered paper-doll system and dynamic dialogue, every trade directly transforms how your character looks—and how NPCs react to you.
+A 2D Unity visual novel and wardrobe-trading game where players meet eccentric characters, negotiate trades, and collect modular outfits to customize their appearance. Built around a layered paper-doll system and dynamic dialogue, every trade directly transforms how your character looks and how NPCs react to you.
 
 ---
 
@@ -40,15 +40,6 @@ A 2D Unity visual novel and wardrobe-trading game where players meet eccentric c
 2. Open the project folder in **Unity Hub**.
 3. Ensure **TextMeshPro** and the **Input System** packages are installed via the Package Manager.
 4. Add your scenes (`MainMenu` and the main gameplay/hub scene) to **File > Build Settings**.
-
-### 2. Optional: Local AI Dialogue Setup (Ollama)
-If your build uses local LLM-driven dialogue for NPC negotiations:
-1. Install **Ollama** from [ollama.com/download](https://ollama.com/download).
-2. Pull the default lightweight model in your terminal:
-   ```bash
-   ollama pull llama3.2
-   ```
-3. Keep the Ollama service running in the background (`http://localhost:11434`) before pressing **Play** in Unity.
 
 ---
 
