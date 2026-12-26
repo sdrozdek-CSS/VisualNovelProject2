@@ -1,13 +1,13 @@
 # Clothing Trade Visual Novel
 
-A 2D Unity visual novel and wardrobe-trading game where players meet eccentric characters, negotiate trades, and collect modular outfits to customize their appearance. Built around a layered paper-doll system and dynamic dialogue, every trade directly transforms how your character looks and how NPCs react to you.
+A 2D Unity visual novel and wardrobe-trading game where players meet peculiar characters, negotiate trades, and collect modular outfits to customize their appearance. Built around a layered paper-doll system and dynamic dialogue, every trade directly transforms how your character looks and how NPCs react to you.
 
 ---
 
 ## Core Gameplay Loop
 
 1. **Meet & Converse:** Encounter distinct NPCs across different locations, each with their own fashion tastes, personality, and available garments.
-2. **Negotiate & Trade:** Engage in visual novel dialogue to barter, persuade, or swap clothing items, accessories, and rare fabrics.
+2. **Negotiate & Trade:** Engage in visual novel dialogue to swap clothing items and accessories.
 3. **Customize Your Look:** Equip newly acquired tops, bottoms, outerwear, footwear, hairstyles, and accessories through the modular paper-doll wardrobe.
 4. **Unlock New Reactions:** Your current outfit and style influence how future NPCs perceive you, opening up new dialogue paths and trade opportunities.
 
@@ -49,6 +49,12 @@ A 2D Unity visual novel and wardrobe-trading game where players meet eccentric c
 * **Tint-Ready Garments:** Clothing and hairstyle sprites intended for color variation are de-saturated to light grayscale (`#CCCCCC` midtones) before import so Unity's `Image.color` produces clean, vibrant hues.
 
 ---
+
+## Asset References
+
+Player character: https://memmoxt.itch.io/clara-character-sprite
+NPCs: https://itch.io/c/4929349/visual-novel-character-asset-by-zaph
+Backgrounds: https://alte.itch.io/uncle-mugens-school
 
 ## License
 
